@@ -1,0 +1,8 @@
+# Compilati
+*.o
+*.out
+movhex
+.DS_Store
+
+# Cartelle di VS Code
+.vscode/
